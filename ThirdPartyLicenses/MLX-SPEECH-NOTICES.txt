@@ -1,0 +1,16 @@
+Optional local bilingual speech runtime
+
+Work Hub can invoke a separately prepared local runtime. The runtime and model
+weights are not included in this app bundle or personal ZIP.
+
+MLX: Apple mlx, MIT License, https://github.com/ml-explore/mlx
+mlx-whisper: mlx-examples contributors, MIT License,
+https://github.com/ml-explore/mlx-examples/tree/main/whisper
+Whisper: OpenAI, MIT License, https://github.com/openai/whisper
+Local weight conversion: mlx-community/whisper-large-v3-mlx,
+https://huggingface.co/mlx-community/whisper-large-v3-mlx
+Pinned model revision: 49e6aa286ad60c14352c404340ded53710378a11
+
+The separately installed Python environment retains its distributions' license
+files, and the local model folder retains its provenance. Do not redistribute
+that runtime or weights without their complete applicable license notices.

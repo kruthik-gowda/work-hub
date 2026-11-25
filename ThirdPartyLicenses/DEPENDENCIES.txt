@@ -1,0 +1,13 @@
+Work Hub local speech adapter
+
+WhisperKit / Argmax OSS Swift is pinned to revision
+9f99b5cb6a907730543823ad271b82532782a899:
+https://github.com/argmaxinc/argmax-oss-swift
+
+ArgmaxOSS-LICENSE.txt contains its MIT license and copyright notice.
+ArgmaxOSS-NOTICES.txt contains incorporated swift-transformers notices,
+Copyright 2022 Hugging Face SAS, and the full Apache License 2.0.
+Work Hub's local tokenizer word grouping adapts the MIT WhisperKit algorithm.
+
+No model weights are bundled. Model assets have their own provenance/license;
+select compatible, trusted local assets. No hosted Pro SDK/service is used.

@@ -1,0 +1,39 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Generated local app bundle
+/dist/
+
+# macOS/editor files
+.DS_Store
+*.xcuserstate
+.vscode/
+.idea/
+
+# Local secrets and environment configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+
+__pycache__/
+*.py[cod]
+
+# Private local diagnostics, captures and account/work exports
+/qa/
+/QA_*.md
+/SLACK_SUGGESTION_TRIAGE_*.md
+/AudioSamples/
+/SpeechEvaluations/
+/Models/
+*.wav
+*.m4a
+*.caf
+*.mp3
+*.pfx
+*.mobileprovision
+*.keychain
+*.keychain-db
