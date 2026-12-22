@@ -33,4 +33,4 @@ This source snapshot excludes personal QA records, screenshots, recordings, tran
 
 ## Status and licensing
 
-A build/check pass does not establish live-provider coverage, transcription accuracy or production readiness. Some paths and permissions require per-device testing. No root project license has been selected; third-party notices are retained in ThirdPartyLicenses. Do not assume a redistribution license from those notices.
+A build/check pass does not establish live-provider coverage, transcription accuracy or production readiness. Some paths and permissions require per-device testing. Work Hub is available under the [MIT License](LICENSE). See [ThirdPartyLicenses](ThirdPartyLicenses/) for dependency licenses and notices. Model weights are distributed separately under their own terms.
